@@ -1,0 +1,7 @@
+{
+  "name": "Sumo",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
